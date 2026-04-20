@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+.plus-jakarta-sans-<uniquifier> {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+.totalcotainer{
+    width: 100%;
+    height: 1200px;
+    background-color:#FFF4E7;
+}
+
+.menubar{
+    width: 100%;
+    height: 100px;
+    position: fixed;
+}
+
+.mainmenu{
+    width: 1600px;
+    height: 100px;
+    margin: auto;
+    display: flex;
+}
+
+.menu{
+    height: 100px;
+    margin-left: 100px;
+}
+
+.logo{
+     font-family: "Work Sans", sans-serif;
+     font-size: 50px;
+     padding-top: 40px;
+
+}
+
+.menu li{
+    list-style: none;
+    display: inline-block;
+    padding: 10px 10px;  
+    margin-left: 150px;
+
+}
+
+.menu li a{
+    text-decoration: none;
+    color: black;
+    font-family: "Work Sans", sans-serif;
+    font-size: 20px;
+    line-height: 90px;
+}
+
+.benner{
+    width: 100%;
+    height: 885px;
+    background-image: url(../image/Banner.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.benner{
+    text-align: center;
+}
+
+.benner h1{
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 80px;
+    color: #0F77FF;
+    padding-top: 400px;
+}
+
+.benner h2{
+    font-family: "Work Sans", sans-serif;
+    font-size: 64px;
+    color: #ffffff;
+    padding-top: 20px;
+}
+
+.benner p{
+    font-family: "Work Sans", sans-serif;
+    font-size: 16px;
+    color: #ffffff;
+    padding-top: 20px;
+}
+
+.benner button{
+    width: 180px;
+    height: 64px;
+    font-family: "Work Sans", sans-serif;
+    font-size:20px ;
+    background-color: #FF900E;
+    color: #FFF4E7;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.firstinfo {
+    text-align: center;
+
+}
+
+.firstinfo h1{
+    font-family: "Work Sans", sans-serif;
+    font-size:48px ;
+    color: black;
+    padding-top: 100px;
+}
+
+.firstinfo p{
+
+     font-family: "Work Sans", sans-serif;
+    font-size:16px ;
+    color: black;
+    padding-top: 10px;
+
+}
+
+.feturesection{
+    width: 1600px;
+    height: 600px;
+    margin: auto;
+    display: flex;
+    margin-top: 100px;
+}
+
+.feture-img{
+    width: 800px;
+    height: 600px;
+}
+
+.feture-info{
+    width: 500px;
+    height: 600px;
+}
+
+.feture-info h1{
+    font-family: "Work Sans", sans-serif;
+    font-size:45px ;
+    font-weight: 100;
+    color: black;
+    margin-top: 200px;
+}
+
+.feture-info h2{
+    font-family: "Work Sans", sans-serif;
+    font-size:45px ;
+    color: #FF900E;
+    margin-top: 20px;
+}
+
+.feture-info p{
+    font-family: "Work Sans", sans-serif;
+    font-size:16px ;
+    color: black;
+    margin-top: 10px;
+}
+
+.feture-info button{
+    width: 180px;
+    height: 64px;
+    font-family: "Work Sans", sans-serif;
+    font-size:20px ;
+    background-color: #FF900E;
+    color: #FFF4E7;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.tuna{
+    font-family: "Work Sans", sans-serif;
+    font-size:70px ;
+    color: #FF900E;
+}
